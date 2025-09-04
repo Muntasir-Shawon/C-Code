@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1717039601 source:d:\c++ codes\project\queue\main.cpp
+	"quetype.h"
+	<iostream>
+
+1717039543 d:\c++ codes\project\queue\quetype.h
+
+1717040190 source:d:\c++ codes\project\queue\quetype.cpp
+	"quetype.h"
+	<iostream>
+

@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1718373126 source:d:\c++ codes\project\nsu_portal\main.cpp
+	"university_portal.h"
+
+1718382019 d:\c++ codes\project\nsu_portal\university_portal.h
+	<iostream>
+	<unordered_map>
+	<vector>
+	<string>
+
+1718382019 source:d:\c++ codes\project\nsu_portal\university_portal.cpp
+	"university_portal.h"
+	<algorithm>
+

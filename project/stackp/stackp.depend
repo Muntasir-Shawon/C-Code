@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1717010895 source:d:\c++ codes\project\stackp\stacktype.cpp
+	<iostream>
+	"stacktype.h"
+
+1717010926 d:\c++ codes\project\stackp\stacktype.h
+

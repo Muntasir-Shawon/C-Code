@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1718555418 source:d:\c++ codes\project\proton\main.cpp
+	"CourseEnrollment.h"
+
+1718555418 d:\c++ codes\project\proton\courseenrollment.h
+	<iostream>
+	<unordered_map>
+	<vector>
+	<string>
+	<algorithm>
+
+1718555454 source:d:\c++ codes\project\proton\courseenrollment.cpp
+	"CourseEnrollment.h"
+
